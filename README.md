@@ -1,4 +1,4 @@
-# Do social media habits predict productivity?
+# Social Media Usage and User Productivity Analysis
 
 Regression analysis of 30,000 **simulated** records on digital habits, lifestyle, work and productivity.
 Course project for Data Analysis and Visualization, by Armela Peci.
